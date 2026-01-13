@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ka">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>მენიუ - კაფე ავრორა</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+
+</html>
+</head>
+
+<body style="background-color: #f7d872;">
+    <style>
+        header {
+            background-color: hsl(39, 100%, 49%);
+            padding: 20px;
+            text-align: center;
+
+        }
+
+        header h1 {
+            color: white;
+            margin: 0;
+            text-emphasis: none;
+            text-align: center;
+        }
+
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+            text-align: center;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+            text-align: center;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        nav ul li a:hover {
+            text-decoration: underline;
+            color: #fff;
+        }
+    </style>
+    <h1 style="text-align: center; color: white;">კაფე ავრორა</h1>
+    <style>
+        nav ul {
+            text-align: center;
+            color: thistle;
+        }
+    </style>
+
+
+    <nav>
+        <ul>
+            <li><a href="index.html">მთავარი</a></li>
+            <li><a href="menu.html">მენიუ</a></li>
+            <li><a href="about.html">ჩვენს შესახებ</a></li>
+            <li><a href="contact.html">კონტაქტი</a></li>
+        </ul>
+    </nav>
+    </header>
+    <section id="home">
+        <style>
+            #home {
+                text-align: center;
+                padding: 50px;
+                background-color: #fff3cd;
+                border-radius: 10px;
+                margin: 20px;
+            }
+
+            #home h2 {
+                text-align: center;
+                color: hsl(39, 100%, 49%);
+            }
+
+            #home p {
+                font-size: 1.2em;
+                color: #333;
+                text-align: center;
+
+            }
+        </style>
+        <h2>კეთილი იყოს თქვენი მობრძანება კაფე ავრორაში!</h2>
+        <p>გემრიელი ყავა და ტკბილეული თქვენთვის.</p>
+    </section>
+    <section id="menu">
+        <style>
+            section {
+                margin: 40px 20px;
+                padding: 20px;
+                background-color: #fff3cd;
+                border-radius: 10px;
+            }
+
+            section h2 {
+                color: hsl(39, 100%, 29%);
+                text-align: center;
+            }
+
+            section p {
+                font-size: 1.1em;
+                color: #333;
+                text-align: center;
+            }
+        </style>
+        <h2>მენიუ</h2>
+        <p>ჩვენი ნამცხვარი და სასმელები</p>
+    </section>
+
+    <section>
+        <h2>ყავა</h2>
+        <style meniu>
+            .menu-item {
+                border: 1px solid #ccc;
+                border-radius: 8px;
+                padding: 15px;
+                margin: 10px 0;
+                background-color: #fff;
+                text-align: center;
+
+            }
+
+            .menu-item h3 {
+                margin-top: 10px;
+                background-color: #fff;
+                border: 1px solid #ccc;
+                text-align: center;
+                padding: 15px;
+
+            }
+
+            .menu-item img {
+                max-width: 100px;
+                display: block;
+                margin-top: 10px;
+                margin-left: auto;
+                margin-right: auto;
+                text-align: match-parent;
+            }
+        </style>
+        <div class="card">
+            <div class="menu-item">
+                <img src="https://media.istockphoto.com/id/625299558/photo/coffee-espresso.jpg?s=612x612&w=0&k=20&c=zv_4LswjnooY5z17LkAZrYouLZy_QGsMfP2qJYsNSSw="
+                    alt="ესპრესო">
+                <h3>☕ ესპრესო - 5ლ</h3>
+                <p>ძლიერი და კონცენტრირებული ყავა.</p>
+            </div>
+            <div class="menu-item">
+                <img src="data:image/jpeg;base64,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"
+                    alt="კაპუჩინო">
+                <h3>☕ კაპუჩინო - 8ლ</h3>
+                <p>ესპრესო რძით და შოკოლადის ფხვნილით.</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrc2tPztEd3gDD0g_tw2hoFgQzY6oclHt3FQ&s"
+                    alt="ლატე">
+                <h3>☕ ლატე - 9ლ</h3>
+                <p>მსუბუქი ესპრესო რძით და კარამელით.</p>
+            </div>
+        </div>
+    </section>
+    <section>
+        <h2>დესერტი</h2>
+        <div class="menu-item">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVx3l209jDCJWm0xlCYP2Apvyl9gGhIhONEQ&s"
+                alt="ჩიზქეიქი">
+            <h3>🍰 ჩიზქეიქი - 8.5ლ</h3>
+            <p>კლასიკური ნამცხვარი კრემ-ყველით.</p>
+        </div>
+        <div class="menu-item">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMTNJgiJ0jAgKnenae0feuwxyAFGbUiM1lnw&s"
+                alt="კექსი">
+            <h3>🧁 კექსი - 4ლ </h3>
+            <p>ტკბილი და ჰაეროვანი კექსი სხვადასხვა გემოთი.</p>
+        </div>
+        <div class="menu-item">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOt-2FVwuEyeWEvk9DF23Qh82Lk0LjSM8x9g&s"
+                alt="ბისკვიტი">
+            <h3>🍪 ბისკვიტი - 5.5ლ</h3>
+            <p>ხრაშუნა და გემრიელი ბისკვიტი.</p>
+        </div>
+    </section>
+    <footer>
+        <style>
+            footer {
+                background-color: hsl(39, 100%, 49%);
+                color: white;
+                text-align: center;
+                padding: 10px;
+                margin-top: 20px;
+            }
+        </style>
+        <p>&copy; 2025 კაფე ავრორა.</p>
+    </footer>
+</body>
